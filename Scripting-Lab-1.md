@@ -3,7 +3,7 @@
 
 This project requires three files, all of which may be found in this repository:
 
-1. &nbsp; An image file to serve as the desktop icon.&nbsp; Here we're using _Trek920.jpeg_ .
+1. &nbsp; An image file to serve as the desktop icon.&nbsp; Here we're using [Trek920.jpeg](https://github.com/PFC-webprojects/ITC-136/blob/master/Trek920.jpeg) .
 2. &nbsp; An executable file to launch the script.&nbsp; Here we're using _stats.desktop_ .
 3. &nbsp; A bash script file.&nbsp; Here we're using _stats.sh_ .
 
